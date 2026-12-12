@@ -60,12 +60,7 @@
 
 ---
 
-## 🏆 GitHub Trophy
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AdminAdi&theme=tokyonight&no-frame=true&margin-w=10" />
-</p>
 
----
 
 ## 📊 GitHub Stats
 <p align="center">
@@ -79,12 +74,6 @@
 
 ---
 
-## 🗓️ Contribution Calendar
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DiyashaSingh&theme=tokyo-night&hide_border=true" />
-</p>
-
----
 
 ## 🌇 Live GitHub Skyline (3D Contribution Graph)
 
