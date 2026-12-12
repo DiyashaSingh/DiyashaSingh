@@ -1,6 +1,6 @@
-<!-- GitHub Profile README for Aditya Singh -->
+<!-- GitHub Profile README for Diyasha Singh -->
 
-<h1 align="center">Hi there 👋, I'm <span style="color:#00ffff;">Aditya Singh</span></h1>
+<h1 align="center">Hi there 👋, I'm <span style="color:#00ffff;">Diyasha Singh</span></h1>
 <h3 align="center">✨ Full-Stack Developer | DevOps Enthusiast | Cloud Explorer ✨</h3>
 
 <p align="center">
@@ -12,36 +12,15 @@
 ## 🚀 About Me
 <img align="right" alt="Coder" width="320" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" />
 
-- 🎓 Pursuing **B.Tech in Computer Science (Cloud & Automation)**
+- 🎓 Pursuing **B.Tech in Computer Science**
 - 💡 Exploring **Full-Stack Development**, **DevOps**, and **Cloud Computing**
 - 💬 I enjoy collaborating on Open Source Projects and Tech Startups
-- 📫 Reach me at: [itsmeaditya3254@gmail.com](mailto:itsmeaditya3254@gmail.com)
+- 📫 Reach me at: [singhdiyasha8@gmail.com](mailto:singhdiyasha8@gmail.com)
 - ⚡ Fun fact: I love turning coffee ☕ into scalable code 💻
 
 ---
 
-## 🌐 Let's Connect
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/aditya-singh-sde/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://x.com/itsmeaditya3254" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" />
-  </a>
-  <a href="https://www.instagram.com/itsmeaditya001?igsh=OWpxb2dzY3ZkdWtu" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-  <a href="mailto:itsmeaditya3254@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-</p>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=AdminAdi&label=Profile+Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
----
 
 ## 🧠 Tech Stack
 
@@ -90,19 +69,19 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdminAdi&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" width="47%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdminAdi&theme=tokyonight&hide_border=false" width="47%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DiyashaSingh&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" width="47%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DiyashaSingh&theme=tokyonight&hide_border=false" width="47%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdminAdi&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiyashaSingh&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" width="60%" />
 </p>
 
 ---
 
 ## 🗓️ Contribution Calendar
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdminAdi&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DiyashaSingh&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
@@ -110,7 +89,7 @@
 ## 🌇 Live GitHub Skyline (3D Contribution Graph)
 
 <p align="center">
-  <a href="https://skyline3d.in/AdminAdi/embed?endDate=2025-06-29" target="_blank">
+  <a href="https://skyline3d.in/DiyashaSingh/embed?endDate=2025-06-29" target="_blank">
     <img src="https://img.shields.io/badge/🌃%20Click%20to%20View%203D%20Skyline-blueviolet?style=for-the-badge" alt="GitHub Skyline Badge" />
   </a>
 </p>
